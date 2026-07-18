@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindchuk Clone - Your Personal Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝 Mindchuk Clone</h1>
+      <p class="subtitle">Text yourself. Tag everything. Find anything.</p>
+    </header>
+
+    <main>
+      <!-- Input Section -->
+      <section class="input-section">
+        <div class="input-wrapper">
+          <textarea 
+            id="noteInput" 
+            placeholder="Type your note here... Use #hashtags to organize"
+            rows="4"
+          ></textarea>
+          <button id="addNoteBtn" class="btn-primary">
+            <span>➕ Add Note</span>
+          </button>
+        </div>
+        <div class="input-hint">
+          💡 Tip: Use #hashtags in your notes for automatic tagging
+        </div>
+      </section>
+
+      <!-- Filters Section -->
+      <section class="filters-section">
+        <div class="search-box">
+          <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="🔍 Search notes..."
+          >
+        </div>
+        <div class="tags-filter" id="tagsFilter">
+          <span class="filter-label">Filter by tag:</span>
+          <button class="tag-btn active" data-tag="">All</button>
+          <!-- Tags will be populated dynamically -->
+        </div>
+      </section>
+
+      <!-- Notes List -->
+      <section class="notes-section">
+        <div class="notes-header">
+          <h2>Your Notes</h2>
+          <span id="notesCount" class="notes-count">0 notes</span>
+        </div>
+        <div id="notesList" class="notes-list">
+          <!-- Notes will be populated dynamically -->
+          <div class="empty-state">
+            <p>No notes yet. Start typing above!</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built for MMG 💰</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
