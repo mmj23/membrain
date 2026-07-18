@@ -1,7 +1,7 @@
 {
-  "name": "mindchuk-clone",
+  "name": "membrain",
   "version": "1.0.0",
-  "description": "A note-taking app inspired by Mindchuk - text yourself notes with automatic tagging",
+  "description": "Membrain - Capture your thoughts, connect your ideas"
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

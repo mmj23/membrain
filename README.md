@@ -1,23 +1,35 @@
-# 📝 Mindchuk Clone
+# 🧠 Membrain
 
-A personal note-taking app inspired by Mindchuk — text yourself notes with automatic hashtag tagging and powerful search.
+**Membrain** — Capture your thoughts, connect your ideas.
+
+A personal note-taking app that works like your brain: fast, connected, and always accessible.
 
 Built for MMG 💰
 
 ## Features
 
-✅ **Quick Note Taking** — Just type and save  
-✅ **Automatic Tagging** — Use #hashtags in your notes, they get extracted automatically  
-✅ **Full-Text Search** — Find any note instantly  
-✅ **Tag Filtering** — View notes by specific tags  
-✅ **Clean UI** — Minimal, distraction-free interface  
-✅ **Persistent Storage** — SQLite database saves everything locally  
+✅ **Quick Capture** — Just type and save, like texting yourself  
+✅ **Auto-Tagging** — Use #hashtags, Membrain organizes them automatically  
+✅ **Neural Search** — Find any thought instantly  
+✅ **Tag Connections** — Filter and connect related ideas  
+✅ **Clean Interface** — Minimal, distraction-free, brain-friendly design  
+✅ **Persistent Memory** — SQLite database remembers everything  
+
+## The Concept
+
+Your brain makes connections. Membrain does too.
+
+- Type a thought with **#hashtags**
+- Membrain extracts and organizes
+- Search across all your mental connections
+- Build a web of ideas over time
 
 ## Tech Stack
 
 - **Backend:** Node.js + Express
-- **Database:** SQLite
+- **Database:** SQLite (persistent storage)
 - **Frontend:** Vanilla HTML/CSS/JavaScript
+- **Design:** Clean, neural-inspired UI
 
 ## Installation
 
@@ -27,9 +39,9 @@ Built for MMG 💰
 
 ### Setup
 
-1. **Clone/download the project:**
+1. **Clone/download:**
    ```bash
-   cd mindchuk-clone
+   cd membrain
    ```
 
 2. **Install dependencies:**
@@ -42,72 +54,67 @@ Built for MMG 💰
    npm start
    ```
    
-   Or for development with auto-reload:
+   Or for development:
    ```bash
    npm run dev
    ```
 
-4. **Open your browser:**
+4. **Open browser:**
    Navigate to `http://localhost:3000`
 
 ## Usage
 
 ### Creating Notes
-- Type in the text area
-- Use #hashtags anywhere in your note (e.g., "Meeting with #team about #project")
-- Click "Add Note" or press Ctrl+Enter (Cmd+Enter on Mac)
+- Type in the capture area
+- Add #hashtags anywhere (e.g., "New watch idea #tudor #grail")
+- Press Ctrl+Enter or click Add
+- Membrain organizes automatically
 
-### Searching
-- Use the search box to filter notes by content
-- Results update as you type
+### Finding Ideas
+- **Search box:** Find by any word or phrase
+- **Tag filters:** Click hashtags to see connected thoughts
+- **All filter:** View your entire mental archive
 
-### Filtering by Tags
-- Click any tag button to show only notes with that tag
-- Click "All" to see everything
-
-### Deleting Notes
-- Click the 🗑️ Delete button on any note
-- Confirm the deletion
+### Managing Thoughts
+- Notes show creation time
+- Delete with one click
+- Tags are automatically extracted and sorted
 
 ## Data Storage
 
-All notes are stored in a local SQLite database file (`notes.db`) in the project directory. This file is created automatically when you first run the app.
+All your thoughts live in `notes.db` (SQLite) — created automatically on first run. Your Membrain grows with you.
 
-## API Endpoints
+## API Reference
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| GET | `/api/notes` | Get all notes (optional: `?search=text&tag=tagname`) |
-| POST | `/api/notes` | Create a new note (body: `{ "content": "your note" }`) |
-| GET | `/api/notes/:id` | Get a specific note by ID |
-| DELETE | `/api/notes/:id` | Delete a note |
-| GET | `/api/tags` | Get all unique tags |
+| GET | `/api/notes` | Get all notes (opt: `?search=text&tag=tag`) |
+| POST | `/api/notes` | Create new thought `{ "content": "..." }` |
+| GET | `/api/notes/:id` | Retrieve specific thought |
+| DELETE | `/api/notes/:id` | Remove a thought |
+| GET | `/api/tags` | Get all unique hashtags |
 
-## Future Integrations
+## Future Features
 
-This MVP is designed to be extended with integrations:
+Membrain is built to expand:
 
-- 📅 **Calendar APIs** — Google Calendar, Outlook
-- ✅ **Task Managers** — Todoist, Notion, Trello
-- 💰 **Finance Apps** — Connect to budgeting tools
-- 🔔 **Webhooks** — Custom integrations via webhook endpoints
+- 🔗 **Webhook integrations** — Connect to other apps
+- 📅 **Calendar sync** — Link thoughts to events
+- ✅ **Task connections** — Todoist, Notion integration
+- 🤖 **AI suggestions** — Smart tag recommendations
 
 ## Customization
 
-The app uses a simple architecture that's easy to extend:
+- **Database:** Modify `database.js` for new fields
+- **API:** Extend `server.js` with new endpoints
+- **UI:** Edit files in `public/` to change the vibe
 
-- **Database:** Edit `database.js` to add new fields or tables
-- **API:** Add new endpoints in `server.js`
-- **UI:** Modify files in the `public/` folder
+## Why Membrain?
 
-## License
-
-MIT — Built with ❤️ for MMG
+Your brain doesn't file things alphabetically. It makes connections, follows threads, sparks ideas. Membrain works the same way — capture quickly, connect naturally, find instantly.
 
 ---
 
-**Pro tip:** This app is perfect for tracking:
-- Watch collection notes (#tudor #rolex #omega)
-- Pokémon card acquisitions (#psa10 #altart)
-- Financial goals (#debtfree #investing)
-- Daily thoughts and ideas
+**Built with 🧠 for MMG**
+
+*"The mind is not a vessel to be filled but a fire to be kindled."* — Plutarch

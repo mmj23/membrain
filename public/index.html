@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mindchuk Clone - Your Personal Notes</title>
+  <title>Membrain — Your Second Brain</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="container">
     <header>
-      <h1>📝 Mindchuk Clone</h1>
-      <p class="subtitle">Text yourself. Tag everything. Find anything.</p>
+      <h1>🧠 Membrain</h1>
+      <p class="subtitle">Capture thoughts. Connect ideas. Remember everything.</p>
     </header>
 
     <main>
@@ -19,15 +19,15 @@
         <div class="input-wrapper">
           <textarea 
             id="noteInput" 
-            placeholder="Type your note here... Use #hashtags to organize"
+            placeholder="What's on your mind? Use #hashtags to connect ideas..."
             rows="4"
           ></textarea>
           <button id="addNoteBtn" class="btn-primary">
-            <span>➕ Add Note</span>
+            <span>⚡ Capture Thought</span>
           </button>
         </div>
         <div class="input-hint">
-          💡 Tip: Use #hashtags in your notes for automatic tagging
+          💡 Pro tip: Tag with #watch #pokemon #finance to organize your mental vault
         </div>
       </section>
 
@@ -37,33 +37,33 @@
           <input 
             type="text" 
             id="searchInput" 
-            placeholder="🔍 Search notes..."
+            placeholder="🔍 Search your Membrain..."
           >
         </div>
         <div class="tags-filter" id="tagsFilter">
-          <span class="filter-label">Filter by tag:</span>
+          <span class="filter-label">Neural pathways:</span>
           <button class="tag-btn active" data-tag="">All</button>
-          <!-- Tags will be populated dynamically -->
+          <!-- Tags populate dynamically -->
         </div>
       </section>
 
       <!-- Notes List -->
       <section class="notes-section">
         <div class="notes-header">
-          <h2>Your Notes</h2>
-          <span id="notesCount" class="notes-count">0 notes</span>
+          <h2>Your Thoughts</h2>
+          <span id="notesCount" class="notes-count">0 thoughts captured</span>
         </div>
         <div id="notesList" class="notes-list">
-          <!-- Notes will be populated dynamically -->
+          <!-- Notes populate dynamically -->
           <div class="empty-state">
-            <p>No notes yet. Start typing above!</p>
+            <p>Your Membrain is ready. Add your first thought above.</p>
           </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>Built for MMG 💰</p>
+      <p>Membrain 🧠 Built for MMG 💰</p>
     </footer>
   </div>
 

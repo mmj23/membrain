@@ -105,6 +105,6 @@ app.use((err, req, res, next) => {
 
 // Start server
 app.listen(PORT, HOST, () => {
-  console.log(`📝 Mindchuk Clone running on http://${HOST}:${PORT}`);
-  console.log(`💾 Database: SQLite (notes.db)`);
+  console.log(`🧠 Membrain running on http://${HOST}:${PORT}`);
+  console.log(`💾 Neural storage: SQLite (notes.db)`);
 });
